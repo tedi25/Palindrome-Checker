@@ -1,0 +1,7 @@
+# Folder
+obj/
+bin/
+
+# Editorconfig files
+.editorconfig
+.vscode/
